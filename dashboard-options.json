@@ -717,7 +717,7 @@
     "2026-08-26": {
       "round_open": "2026-08-24",
       "latest": "2026-11-10",
-      "round_closed": false
+      "round_closed": true
     },
     "2026-09-02": {
       "round_open": "2026-08-31",
@@ -776,12 +776,12 @@
     },
     "2026-11-18": {
       "round_open": "2026-11-16",
-      "latest": "2026-11-19",
+      "latest": "2026-11-26",
       "round_closed": false
     }
   },
   "intervals": [50, 80, 95],
   "default_interval": 80,
   "current_nowcast_date": "2026-11-18",
-  "last_updated": "2026-11-19 14:56:03.203012"
+  "last_updated": "2026-11-26 14:45:33.716084"
 }

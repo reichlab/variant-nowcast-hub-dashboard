@@ -716,72 +716,72 @@
     },
     "2026-08-26": {
       "round_open": "2026-08-24",
-      "latest": "2026-11-10",
+      "latest": "2026-11-17",
       "round_closed": true
     },
     "2026-09-02": {
       "round_open": "2026-08-31",
-      "latest": "2026-11-10",
-      "round_closed": false
+      "latest": "2026-11-17",
+      "round_closed": true
     },
     "2026-09-09": {
       "round_open": "2026-09-07",
-      "latest": "2026-11-10",
+      "latest": "2026-11-17",
       "round_closed": false
     },
     "2026-09-16": {
       "round_open": "2026-09-14",
-      "latest": "2026-11-10",
+      "latest": "2026-11-17",
       "round_closed": false
     },
     "2026-09-23": {
       "round_open": "2026-09-21",
-      "latest": "2026-11-10",
+      "latest": "2026-11-17",
       "round_closed": false
     },
     "2026-09-30": {
       "round_open": "2026-09-28",
-      "latest": "2026-11-10",
+      "latest": "2026-11-17",
       "round_closed": false
     },
     "2026-10-07": {
       "round_open": "2026-10-05",
-      "latest": "2026-11-10",
+      "latest": "2026-11-17",
       "round_closed": false
     },
     "2026-10-14": {
       "round_open": "2026-10-12",
-      "latest": "2026-11-10",
+      "latest": "2026-11-17",
       "round_closed": false
     },
     "2026-10-21": {
       "round_open": "2026-10-19",
-      "latest": "2026-11-10",
+      "latest": "2026-11-17",
       "round_closed": false
     },
     "2026-10-28": {
       "round_open": "2026-10-26",
-      "latest": "2026-11-10",
+      "latest": "2026-11-17",
       "round_closed": false
     },
     "2026-11-04": {
       "round_open": "2026-11-02",
-      "latest": "2026-11-10",
+      "latest": "2026-11-17",
       "round_closed": false
     },
     "2026-11-11": {
       "round_open": "2026-11-09",
-      "latest": "2026-11-10",
+      "latest": "2026-11-17",
       "round_closed": false
     },
     "2026-11-18": {
       "round_open": "2026-11-16",
-      "latest": "2026-11-26",
+      "latest": "2026-12-01",
       "round_closed": false
     }
   },
   "intervals": [50, 80, 95],
   "default_interval": 80,
   "current_nowcast_date": "2026-11-18",
-  "last_updated": "2026-11-26 14:45:33.716084"
+  "last_updated": "2026-12-03 14:57:56.983791"
 }
